@@ -90,19 +90,19 @@ const portfolioData = [
 
   {
     title: "Akky Bakery",
-    desc: "Website portfolio saat ini yang dibuat menggunakan HTML, CSS, dan JS",
-    tech: ["HTML, CSS, JS"],
-    live: "#",
-    code: "https://github.com/mardianakky/portfolio"
-  },
-
-{
-    title: "portfolio",
     desc: "Website toko roti sederhana yang dibuat menggunakan HTML untuk menampilkan berbagai produk roti.",
     tech: ["HTML"],
     live: "#",
     code: "https://github.com/mardianakky/akky_bakery"
   },
+
+{
+  title: "portfolio",
+  desc: "Website portfolio saat ini yang dibuat menggunakan HTML, CSS, dan JS",
+  tech: ["HTML", "CSS", "JS"],
+  live: "#",
+  code: "https://github.com/mardianakky/portfolio"
+},
 ];
 
 // -----------------------------
