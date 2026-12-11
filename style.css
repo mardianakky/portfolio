@@ -6,7 +6,7 @@
   --bg2:#141a33;
   --text:#eaeaf0;
   --muted: rgba(234,234,240,.72);
-  --glass: rgba(255,255,255,.06);
+  --glass: rgba(255,255,255,.06)
   --glass2: rgba(255,255,255,.09);
   --line: rgba(255,255,255,.10);
   --accent:#ff4a57;
@@ -16,55 +16,73 @@
 
 *{ margin:0; padding:0; box-sizing:border-box; }
 
-body{
-  min-height:100vh;
-  color: var(--text);
-  font-family: "Poppins", sans-serif;
-  background: radial-gradient(1200px 600px at 10% 10%, rgba(77,181,255,.18), transparent 60%),
-              radial-gradient(1000px 700px at 90% 20%, rgba(255,74,87,.16), transparent 60%),
-              linear-gradient(120deg, var(--bg1), var(--bg2));
-  overflow-x:hidden;
+body {
+    min-height: 100vh;
+    color: var(--text);
+    font-family: "Poppins", sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(11, 16, 32, 0.65),
+            rgba(11, 16, 32, 0.75)
+        ),
+        url("image/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
 }
 
 /* Light mode */
-body.theme-light{
-  --bg1:#eef2ff;
-  --bg2:#f8fafc;
-  --text:#0b1020;
-  --muted: rgba(11,16,32,.75);
-  --glass: rgba(0,0,0,.05);
-  --glass2: rgba(0,0,0,.06);
-  --line: rgba(0,0,0,.10);
-  --shadow: 0 16px 40px rgba(0,0,0,.12);
-  background: radial-gradient(1200px 600px at 10% 10%, rgba(77,181,255,.22), transparent 60%),
-              radial-gradient(1000px 700px at 90% 20%, rgba(255,74,87,.18), transparent 60%),
-              linear-gradient(120deg, var(--bg1), var(--bg2));
+body.theme-light {
+    --bg1: #eef2ff;
+    --bg2: #f8fafc;
+    --text: #0b1020;
+    --muted: rgba(11,16,32,.75);
+    --glass: rgba(255,255,255,.65);
+    --glass2: rgba(255,255,255,.75);
+    --line: rgba(0,0,0,.10);
+    --shadow: 0 16px 40px rgba(0,0,0,.12);
+
+    background:
+        linear-gradient(
+            rgba(255,255,255,.55),
+            rgba(255,255,255,.65)
+        ),
+        url("image/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 /* =========================
    MOVING THEME BACKGROUND
 ========================= */
-.bg-animated{
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
+.bg-animated {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            rgba(11, 16, 32, 0.55),
+            rgba(11, 16, 32, 0.65)
+        ),
+        url("./image/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background: transparent;
 }
 
-.bg-animated::before{
-  content:"";
-  position:absolute;
-  inset:-40%;
-  background: linear-gradient(120deg,
-    rgba(255,74,87,.18),
-    rgba(77,181,255,.16),
-    rgba(255,255,255,.06),
-    rgba(255,74,87,.14)
-  );
-  filter: blur(30px);
-  animation: gradientMove 10s ease-in-out infinite alternate;
-}
+
 
 @keyframes gradientMove{
   0%   { transform: translate3d(-5%, -5%, 0) rotate(0deg) scale(1); }
@@ -635,4 +653,8 @@ body.theme-light .footer{ background: rgba(255,255,255,.55); }
 #typingText{
   font-weight: 600;
   transition: color .4s ease;
+}
+
+.bg-animated {
+    display: none;
 }
