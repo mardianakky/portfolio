@@ -92,7 +92,7 @@ const portfolioData = [
     title: "Akky Bakery",
     desc: "Website toko roti sederhana yang dibuat menggunakan HTML untuk menampilkan berbagai produk roti.",
     tech: ["HTML"],
-    live: "#",
+    live: "https://mardianakky.github.io/akky_bakery/",
     code: "https://github.com/mardianakky/akky_bakery"
   },
 
@@ -100,7 +100,7 @@ const portfolioData = [
   title: "portfolio",
   desc: "Website portfolio saat ini yang dibuat menggunakan HTML, CSS, dan JS",
   tech: ["HTML", "CSS", "JS"],
-  live: "#",
+  live: "https://mardianakky.github.io/portfolio/",
   code: "https://github.com/mardianakky/portfolio"
 },
 ];
